@@ -25,6 +25,7 @@
   ],
   "scripts": {
     "build": "tsc",
+    "prepack": "npm run build",
     "typecheck": "tsc --noEmit",
     "test": "jest",
     "conformance": "jest --config jest.conformance.config.js"
