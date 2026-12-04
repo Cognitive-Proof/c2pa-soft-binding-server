@@ -1,6 +1,6 @@
 {
   "name": "@cognitiveproof/softbinding-api-plugin-excerpt",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Excerpt soft bindings for the C2PA Soft Binding Resolution API server: finds the signed text an un-watermarked excerpt was copied from, by winnowed word-shingle fingerprints",
   "license": "MIT",
   "repository": {
