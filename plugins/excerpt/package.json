@@ -1,0 +1,30 @@
+{
+  "name": "@cognitiveproof/softbinding-api-plugin-excerpt",
+  "version": "0.1.0",
+  "description": "Excerpt soft bindings for the C2PA Soft Binding Resolution API server: finds the signed text an un-watermarked excerpt was copied from, by winnowed word-shingle fingerprints",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cognitive-Proof/c2pa-soft-binding-server.git",
+    "directory": "plugins/excerpt"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@cognitiveproof/softbinding-api-plugin-types": "^1.2.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.11",
+    "typescript": "^5.3.3"
+  }
+}
