@@ -1,5 +1,11 @@
 # @cognitiveproof/softbinding-api-conformance
 
+## 1.1.1
+
+### Patch Changes
+
+- [#32](https://github.com/Cognitive-Proof/c2pa-soft-binding-server/pull/32) [`ca7f70e`](https://github.com/Cognitive-Proof/c2pa-soft-binding-server/commit/ca7f70ef98b9526e288f434b36fa7b843e65fcb6) Thanks [@mrappard](https://github.com/mrappard)! - Ship the compiled CLI. 1.1.0 was published without `dist/`, so `npx @cognitiveproof/softbinding-api-conformance` couldn't start. The package now builds itself before it is packed.
+
 ## 1.1.0
 
 ### Minor Changes
